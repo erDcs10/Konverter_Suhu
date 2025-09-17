@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textViewJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KONVERTER SUHU"
+        android:textAlignment="center"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.096" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="By Erlangga Deanda"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViewJudul" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/editTextLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberSigned|numberDecimal"
+        android:maxLength="4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textViewJudul"/>
+
+    <View
+        android:id="@+id/sizeReference"
+        android:layout_width="254dp"
+        android:layout_height="65dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toTopOf="@+id/editTextLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView2" />
+
+    <Button
+        android:id="@+id/buttonConvertReamur2Fahrenheit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Celcius to Fahrenheit"
+        app:layout_constraintEnd_toEndOf="@+id/sizeReference"
+        app:layout_constraintStart_toStartOf="@+id/sizeReference"
+        app:layout_constraintTop_toBottomOf="@+id/sizeReference" />
+
+    <Button
+        android:id="@+id/buttonCelcius2Reamur"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Celcius to Reamur"
+        app:layout_constraintEnd_toEndOf="@+id/sizeReference"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="@+id/sizeReference"
+        app:layout_constraintTop_toBottomOf="@+id/buttonConvertReamur2Fahrenheit" />
+
+    <Button
+        android:id="@+id/buttonFahrenheit2Celcius"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Fahrenheit to Celcius"
+        app:layout_constraintEnd_toEndOf="@+id/buttonCelcius2Reamur"
+        app:layout_constraintStart_toStartOf="@+id/buttonCelcius2Reamur"
+        app:layout_constraintTop_toBottomOf="@+id/buttonCelcius2Reamur" />
+
+    <Button
+        android:id="@+id/buttonFahrenheit2Reamur"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Fahrenheit to Reamur"
+        app:layout_constraintEnd_toEndOf="@+id/buttonFahrenheit2Celcius"
+        app:layout_constraintStart_toStartOf="@+id/buttonFahrenheit2Celcius"
+        app:layout_constraintTop_toBottomOf="@+id/buttonFahrenheit2Celcius" />
+
+    <Button
+        android:id="@+id/buttonReamur2Celcius"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Reamur to Celcius"
+        app:layout_constraintEnd_toEndOf="@+id/buttonFahrenheit2Reamur"
+        app:layout_constraintStart_toStartOf="@+id/buttonFahrenheit2Reamur"
+        app:layout_constraintTop_toBottomOf="@+id/buttonFahrenheit2Reamur" />
+
+    <Button
+        android:id="@+id/buttonReamur2Fahrenheit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Reamur to Fahrenheit"
+        app:layout_constraintEnd_toEndOf="@+id/buttonReamur2Celcius"
+        app:layout_constraintStart_toStartOf="@+id/buttonReamur2Celcius"
+        app:layout_constraintTop_toBottomOf="@+id/buttonReamur2Celcius" />
+
+    <androidx.constraintlayout.widget.Group android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
